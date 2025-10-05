@@ -1,0 +1,31 @@
+.btn{
+    width: 100%;                /* w-full */
+  background-color: #f3f4f6;  /* bg-gray-100 */
+  border: 1px solid #d1d5db;  /* border border-gray-300 */
+  color: #6b21a8;             /* text-purple-800 */
+  padding: 0.5rem 0;          /* py-2 */
+  border-radius: 0.5rem;      /* rounded-lg */
+  cursor: pointer;            /* cursor-pointer */
+  transition: background-color 0.2s ease, border-color 0.2s ease; /* transition */
+  margin-bottom: 1rem; 
+}
+
+
+.btn:hover {
+  background-color: #e9d5ff;  /* hover:bg-purple-200 */
+  border-color: #c084fc;      /* hover:border-purple-300 */
+}
+
+.submitBtn {
+  width: 100%;                /* w-full */
+  background-color: #8b5cf6;  /* bg-purple-500 */
+  color: #ffffff;             /* text-white */
+  padding: 0.5rem 0;          /* py-2 */
+  border-radius: 0.5rem;      /* rounded-lg */
+  cursor: pointer;            /* cursor-pointer */
+  transition: background-color 0.2s ease; /* smooth hover */
+}
+
+.submitBtn:hover {
+  background-color: #7c3aed;  /* hover:bg-purple-600 */
+}

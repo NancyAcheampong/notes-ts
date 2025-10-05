@@ -1,0 +1,58 @@
+/* Container for all notes */
+.noteContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem; /* space-y-4 = 1rem gap between items */
+}
+
+/* Individual note card */
+.noteCard {
+  padding: 1rem; /* p-4 = 1rem padding */
+  border-left-width: 4px; /* border-l-4 */
+  border-left-style: solid;
+  border-radius: 0.5rem; /* rounded-lg */
+  background-color: white; /* bg-white */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+}
+
+/* Note title */
+.noteTitle {
+  font-size: 1.125rem; /* text-lg */
+  font-weight: 700; /* font-bold */
+  line-height: 1.75rem;
+}
+
+/* Category and Priority details */
+.noteDetail {
+  margin-bottom: 0.25rem; /* mb-1 */
+  font-size: 0.875rem; /* text-sm */
+  line-height: 1.25rem;
+  color: #4b5563; /* text-gray-600 */
+}
+
+/* Description text */
+.noteDescription {
+  margin-top: 0.5rem; /* mt-2 */
+}
+
+/* Delete button */
+.deleteButton {
+  margin-top: 0.75rem; /* mt-3 */
+  color: #ef4444; /* text-red-500 */
+  cursor: pointer;
+  transition: color 0.15s ease-in-out;
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+}
+
+.deleteButton:hover {
+  color: #b91c1c; /* hover:text-red-700 */
+}
+
+/* Text muted (for "No Notes Yet" message) */
+.textMuted {
+  color: #6b7280; /* Typical muted gray color */
+  font-style: italic;
+}

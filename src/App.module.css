@@ -1,0 +1,20 @@
+/* Main app container */
+.appContainer {
+  max-width: 32rem; /* max-w-lg = 32rem (512px) */
+  margin-left: auto; /* mx-auto = horizontal centering */
+  margin-right: auto;
+  margin-top: 2.5rem; /* mt-10 = 2.5rem */
+  padding: 1.5rem; /* p-6 = 1.5rem padding */
+  background-color: #f3f4f6; /* bg-gray-100 */
+  border-radius: 0.5rem; /* rounded-lg */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+}
+
+/* App title */
+.appTitle {
+  font-size: 1.5rem; /* text-2xl */
+  line-height: 2rem;
+  font-weight: 700; /* font-bold */
+  margin-bottom: 1rem; /* mb-4 */
+  text-align: center; /* text-center */
+}

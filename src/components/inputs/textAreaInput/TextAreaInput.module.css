@@ -1,0 +1,13 @@
+.mb4 {
+  margin-bottom: 1rem;
+}
+.label {
+  display: block;
+  font-weight: 600;
+}
+.inputField {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+}
